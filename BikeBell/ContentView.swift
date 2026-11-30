@@ -9,7 +9,7 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject var motionManager = MotionManager()
-    @StateObject var soundManager = SoundManager()
+    @StateObject var soundManager = SoundManager.shared
     @AppStorage("sensitivity") var sensitivity: Double = 100 // Persist sensitivity setting
     @AppStorage("threshold") var threshold: Double = 11   // Persist threshold setting
     @State var isRinging = false
@@ -68,31 +68,30 @@ struct ContentView: View {
                     .padding(.bottom, 16)
             }
         }
+// ... (context maintained by tool, providing simple blocks)
         .onTapGesture {
             // Toggle motion detection when tapping anywhere on the screen
-            if motionManager.isActive {
-                motionManager.stopUpdates()
-            } else {
-                do {
-                    try motionManager.startUpdates()
-                } catch {
-                    errorMessage = "Failed to start motion detection: \(error.localizedDescription)"
-                    showingError = true
+            Task { @MainActor in
+                if motionManager.isActive {
+                    motionManager.stopUpdates()
+                } else {
+                    motionManager.startUpdates()
                 }
             }
         }
         .onAppear {
+            if !motionManager.isActive {
+                motionManager.startUpdates()
+            }
+            
             // Set up preview notification handlers
             NotificationCenter.default.addObserver(
                 forName: Notification.Name("PreviewStartMotionUpdates"),
                 object: nil,
                 queue: .main
             ) { _ in
-                do {
-                    try motionManager.startUpdates()
-                } catch {
-                    errorMessage = "Failed to start motion detection: \(error.localizedDescription)"
-                    showingError = true
+                Task { @MainActor in
+                    motionManager.startUpdates()
                 }
             }
             
@@ -101,7 +100,9 @@ struct ContentView: View {
                 object: nil,
                 queue: .main
             ) { _ in
-                motionManager.acceleration = 2.0
+                Task { @MainActor in
+                    motionManager.acceleration = 2.0
+                }
             }
             
             NotificationCenter.default.addObserver(
@@ -188,7 +189,10 @@ struct ContentView: View {
                         .listSectionSpacing(20) // Add spacing between sections
                         
                         Section(header: Text("BELL TYPE").font(.headline).fontWeight(.medium).foregroundColor(Color(red: 0.9, green: 0.9, blue: 0.92)).padding(.bottom, 8)) { // Smaller section header like reference
-                            Picker("Bell Sound", selection: $soundManager.currentBellType) {
+                            Picker("Bell Sound", selection: Binding(
+                                get: { BellSettingsStore.shared.currentBellType },
+                                set: { BellSettingsStore.shared.currentBellType = $0 }
+                            )) {
                                 ForEach(BellType.allCases, id: \.self) { bellType in
                                     Text(bellType.rawValue)
                                         .foregroundColor(.white)

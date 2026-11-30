@@ -1,0 +1,38 @@
+2026-01-01 07:09:14 +0000 [MT] Beginning distribution assistant for archive: BikeBell, task: 2
+2026-01-01 07:09:14 +0000 [MT] state.isLastStepViewControllerNameKnown = 0
+2026-01-01 07:09:14 +0000 [MT] state.isLastStepViewControllerNameKnown = 0
+2026-01-01 07:09:16 +0000 [MT] Proceeding to distribution step IDEDistributionPlanDriverStepViewController, context: <IDEDistributionContext: 0xc5298b980; archive(resolved)="<IDEArchive: 0xc6b29f100>", distributionTask(resolved)="2", distributionDestination(resolved)="(null)", distributionMethod(resolved)="(null)", team(resolved)="(null)">
+	Chain (3, self inclusive):
+	<IDEDistributionContext: 0xc5298b980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7700; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+</IDEDistributionContext: 0xc5298b980>
+2026-01-01 07:09:16 +0000 [MT] state.isLastStepViewControllerNameKnown = 0
+2026-01-01 07:09:16 +0000  Starting export with options: {"testFlightInternalTestingOnly":false,"embedOnDemandResourcesAssetPacksInBundle":false,"thinning":"<none>","signingStyle":"automatic","manageAppVersionAndBuildNumber":true,"generateAppStoreInformation":false,"destination":"upload","method":"app-store-connect","stripSwiftSymbols":true,"uploadSymbols":true,"raiseProfileSupportOptionalToRequired":false}
+2026-01-01 07:09:16 +0000  Running step: IDEDistributionAnalyzeArchiveStep with <IDEDistributionContext: 0xc5298a800; archive(resolved)="<IDEArchive: 0xc6b29f100>", distributionTask(resolved)="2", distributionDestination(resolved)="2", distributionMethod(resolved)="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team(resolved)="(null)">
+	Chain (5, self inclusive):
+	<IDEDistributionContext: 0xc5298a800; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b480; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7700; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+</IDEDistributionContext: 0xc5298a800>
+2026-01-01 07:09:16 +0000  Running step: IDEDistributionTeamStep with <IDEDistributionContext: 0xc5298a580; archive(resolved)="<IDEArchive: 0xc6b29f100>", distributionTask(resolved)="2", distributionDestination(resolved)="2", distributionMethod(resolved)="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team(resolved)="<IDEProvisioningDisambiguatableBasicTeam: 0xc61c25ac0; teamID='U88A3D8S6W', teamName='Nicholas Spackman', teamType='Individual', username='nicholasspackman@gmail.com', isFreeProvisioningTeam='0'>">
+	Chain (6, self inclusive):
+	<IDEDistributionContext: 0xc5298a580; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="<IDEProvisioningDisambiguatableBasicTeam: 0xc61c25ac0; teamID='U88A3D8S6W', teamName='Nicholas Spackman', teamType='Individual', username='nicholasspackman@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0xc5298a800; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b480; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7700; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+</IDEDistributionContext: 0xc5298a580>
+2026-01-01 07:09:16 +0000  Running step: IDEDistributionUploadAccountStep with <IDEDistributionContext: 0xc5298aa80; archive(resolved)="<IDEArchive: 0xc6b29f100>", distributionTask(resolved)="2", distributionDestination(resolved)="2", distributionMethod(resolved)="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team(resolved)="<IDEProvisioningDisambiguatableBasicTeam: 0xc61c25ac0; teamID='U88A3D8S6W', teamName='Nicholas Spackman', teamType='Individual', username='nicholasspackman@gmail.com', isFreeProvisioningTeam='0'>">
+	Chain (7, self inclusive):
+	<IDEDistributionContext: 0xc5298aa80; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="<IDEProvisioningDisambiguatableBasicTeam: 0xc61c25ac0; teamID='U88A3D8S6W', teamName='Nicholas Spackman', teamType='Individual', username='nicholasspackman@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0xc5298a580; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="<IDEProvisioningDisambiguatableBasicTeam: 0xc61c25ac0; teamID='U88A3D8S6W', teamName='Nicholas Spackman', teamType='Individual', username='nicholasspackman@gmail.com', isFreeProvisioningTeam='0'>">
+	<IDEDistributionContext: 0xc5298a800; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b480; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="<IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>", team="(null)">
+	<IDEDistributionContext: 0xc5298b980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7700; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+	<IDEDistributionContext: 0xc533f7980; archive = "<IDEArchive: 0xc6b29f100>", distributionMethod="(null)", team="(null)">
+</IDEDistributionContext: 0xc5298aa80>

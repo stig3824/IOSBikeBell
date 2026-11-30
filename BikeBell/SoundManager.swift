@@ -4,11 +4,13 @@ import UIKit
 enum BellType: String, CaseIterable {
     case regular = "Regular Bell"
     case cow = "Cow Bell"
+    case dingDong = "Ding Dong"
     
     var soundFileName: String {
         switch self {
         case .regular: return "bike_bell"
         case .cow: return "cowbell"
+        case .dingDong: return "ding_dong"
         }
     }
     
@@ -38,25 +40,40 @@ enum SoundManagerError: Error, LocalizedError {
 }
 
 class SoundManager: NSObject, ObservableObject, AVAudioPlayerDelegate {
+    static let shared = SoundManager()
+    private let audioQueue = DispatchQueue(label: "BikeBell.AudioQueue", qos: .userInitiated)
     private var soundURLs: [BellType: URL] = [:]
     private var activePlayers: [AVAudioPlayer] = []
-    @Published var currentBellType: BellType = .regular
+    private var completionHandler: (() -> Void)?
+    private var isAudioSessionActive = false
     @Published var errorMessage: String?
     
     override init() {
         super.init()
-        setupAudio()
         setupSoundURLs()
-    }
-    
-    private func setupAudio() {
-        do {
-            try AVAudioSession.sharedInstance().setCategory(.ambient, mode: .default, options: [.mixWithOthers])
-            try AVAudioSession.sharedInstance().setActive(true)
-        } catch {
-            errorMessage = "Failed to set up audio session: \(error.localizedDescription)"
+        NotificationCenter.default.addObserver(
+            forName: UIApplication.didBecomeActiveNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            self?.isAudioSessionActive = false
+        }
+        NotificationCenter.default.addObserver(
+            forName: UIApplication.didEnterBackgroundNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            self?.stopPlayback()
+        }
+        NotificationCenter.default.addObserver(
+            forName: UIApplication.willResignActiveNotification,
+            object: nil,
+            queue: .main
+        ) { [weak self] _ in
+            self?.stopPlayback()
         }
     }
+    
     
     private func setupSoundURLs() {
         for bellType in BellType.allCases {
@@ -69,34 +86,60 @@ class SoundManager: NSObject, ObservableObject, AVAudioPlayerDelegate {
     }
     
     func playBell(intensity: Double) throws {
-        try playCustomBell(intensity: intensity)
+        audioQueue.async {
+            self.playBellOnAudioQueue(intensity: intensity)
+        }
     }
     
-    private func playCustomBell(intensity: Double) throws {
-        guard let url = soundURLs[currentBellType] else {
-            throw SoundManagerError.soundFileNotFound
+    func playFiniteBurst(duration: TimeInterval, intensity: Double) {
+        audioQueue.async {
+            self.isAudioSessionActive = false
+            let ringInterval: TimeInterval = 0.2
+            let rings = max(1, Int(duration / ringInterval))
+            for index in 0..<rings {
+                self.audioQueue.asyncAfter(deadline: .now() + (Double(index) * ringInterval)) {
+                    self.playBellOnAudioQueue(intensity: intensity)
+                }
+            }
+        }
+    }
+    
+    nonisolated func stopPlayback() {
+        DispatchQueue.main.async {
+            self.activePlayers.forEach { $0.stop() }
+            self.activePlayers.removeAll()
+            self.isAudioSessionActive = false
+            self.audioQueue.async {
+                do {
+                    try AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+                } catch {
+                    print("BikeBell audio session deactivation failed: \(error.localizedDescription)")
+                }
+            }
+        }
+    }
+    
+    private func playBellOnAudioQueue(intensity: Double) {
+        let selectedBellType = BellSettingsStore.shared.currentBellType
+        guard let url = soundURLs[selectedBellType] else {
+            print("BikeBell missing sound file for \(selectedBellType.rawValue)")
+            return
         }
         
         do {
             let player = try AVAudioPlayer(contentsOf: url)
             player.volume = Float(min(intensity * 2, 1.0))
             player.delegate = self
-            
-            // Clean up finished players before adding new one
-            cleanupFinishedPlayers()
-            
-            // Add to active players before playing
-            activePlayers.append(player)
-            
+            _ = player.prepareToPlay()
+            DispatchQueue.main.async {
+                self.cleanupFinishedPlayers()
+                self.activePlayers.append(player)
+            }
             if !player.play() {
-                throw SoundManagerError.playbackFailed
+                print("BikeBell playback skipped: player.play() returned false")
             }
         } catch {
-            if error is SoundManagerError {
-                throw error
-            } else {
-                throw SoundManagerError.playerCreationFailed
-            }
+            print("BikeBell player creation failed: \(error.localizedDescription)")
         }
     }
     
@@ -107,4 +150,4 @@ class SoundManager: NSObject, ObservableObject, AVAudioPlayerDelegate {
     func audioPlayerDidFinishPlaying(_ player: AVAudioPlayer, successfully flag: Bool) {
         cleanupFinishedPlayers()
     }
-} 
+}

@@ -1,0 +1,263 @@
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodAppStoreDistributionVisionOS: 0xc52c51aa0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodMacAppStoreDistribution: 0xc52c51d60> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Accepted distribution method <IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodTVOSAppStoreDistribution: 0xc52c513f0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodWatchOSAdHoc: 0xc52c51a90> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodMacAdHoc: 0xc52c51ac0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodTVOSAdHoc: 0xc52c51c10> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Accepted distribution method <IDEDistributionMethodiOSAdHoc: 0xc52c51cb0>
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodAdHocVisionOS: 0xc52c51da0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Accepted distribution method <IDEDistributionMethodiOSEnterprise: 0xc52c51b00>
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodTVOSEnterprise: 0xc52c51630> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodWatchOSEnterprise: 0xc52c50f90> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodEnterpriseVisionOS: 0xc52c515d0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodTVOSDevelopmentSigned: 0xc52c51ab0> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Accepted distribution method <IDEDistributionMethodDevelopmentSigned: 0xc52c51d90>
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodDevelopmentSignedVisionOS: 0xc52c51400> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodWatchOSDevelopmentSigned: 0xc52c51e00> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodDeveloperID: 0xc52c51c30> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodDeveloperIDNotarizedApp: 0xc52c51540> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodSaveBuiltProducts: 0xc52c51a60> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodDevelopmentSignedMac: 0xc52c51b20> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodMacApplication: 0xc52c51b90> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodTVOSAppStoreValidation: 0xc52c51b10> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodMacAppStoreValidation: 0xc52c51b50> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodiOSAppStoreValidation: 0xc52c51d50> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodAppStoreValidationVisionOS: 0xc52c51570> because it doesn't support distributing archive
+2026-01-01 07:09:14 +0000 [MT] Rejected distribution method <IDEDistributionMethodExportArchive: 0xc52c51a70> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAppStoreDistributionVisionOS: 0xc52c51aa0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAppStoreDistribution: 0xc52c51d60> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAppStoreDistribution: 0xc52c513f0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSAdHoc: 0xc52c51a90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAdHoc: 0xc52c51ac0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAdHoc: 0xc52c51c10> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSAdHoc: 0xc52c51cb0>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAdHocVisionOS: 0xc52c51da0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSEnterprise: 0xc52c51b00>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSEnterprise: 0xc52c51630> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSEnterprise: 0xc52c50f90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodEnterpriseVisionOS: 0xc52c515d0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSDevelopmentSigned: 0xc52c51ab0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodDevelopmentSigned: 0xc52c51d90>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDevelopmentSignedVisionOS: 0xc52c51400> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSDevelopmentSigned: 0xc52c51e00> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDeveloperID: 0xc52c51c30> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDeveloperIDNotarizedApp: 0xc52c51540> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodSaveBuiltProducts: 0xc52c51a60> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDevelopmentSignedMac: 0xc52c51b20> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacApplication: 0xc52c51b90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAppStoreValidation: 0xc52c51b10> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAppStoreValidation: 0xc52c51b50> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodiOSAppStoreValidation: 0xc52c51d50> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAppStoreValidationVisionOS: 0xc52c51570> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodExportArchive: 0xc52c51a70> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Available distribution methods: {(
+    <IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>,
+    <IDEDistributionMethodiOSAdHoc: 0xc52c51cb0>,
+    <IDEDistributionMethodiOSEnterprise: 0xc52c51b00>,
+    <IDEDistributionMethodDevelopmentSigned: 0xc52c51d90>
+)}
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAppStoreDistributionVisionOS: 0xc52c51aa0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAppStoreDistribution: 0xc52c51d60> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAppStoreDistribution: 0xc52c513f0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSAdHoc: 0xc52c51a90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAdHoc: 0xc52c51ac0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAdHoc: 0xc52c51c10> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSAdHoc: 0xc52c51cb0>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAdHocVisionOS: 0xc52c51da0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodiOSEnterprise: 0xc52c51b00>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSEnterprise: 0xc52c51630> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSEnterprise: 0xc52c50f90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodEnterpriseVisionOS: 0xc52c515d0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSDevelopmentSigned: 0xc52c51ab0> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Accepted distribution method <IDEDistributionMethodDevelopmentSigned: 0xc52c51d90>
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDevelopmentSignedVisionOS: 0xc52c51400> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodWatchOSDevelopmentSigned: 0xc52c51e00> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDeveloperID: 0xc52c51c30> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDeveloperIDNotarizedApp: 0xc52c51540> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodSaveBuiltProducts: 0xc52c51a60> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodDevelopmentSignedMac: 0xc52c51b20> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacApplication: 0xc52c51b90> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodTVOSAppStoreValidation: 0xc52c51b10> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodMacAppStoreValidation: 0xc52c51b50> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodiOSAppStoreValidation: 0xc52c51d50> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodAppStoreValidationVisionOS: 0xc52c51570> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Rejected distribution method <IDEDistributionMethodExportArchive: 0xc52c51a70> because it doesn't support distributing archive
+2026-01-01 07:09:16 +0000  Available distribution methods: {(
+    <IDEDistributionMethodiOSAppStoreDistribution: 0xc52c51e30>,
+    <IDEDistributionMethodiOSAdHoc: 0xc52c51cb0>,
+    <IDEDistributionMethodiOSEnterprise: 0xc52c51b00>,
+    <IDEDistributionMethodDevelopmentSigned: 0xc52c51d90>
+)}
+2026-01-01 07:09:16 +0000  IDEDistributionItem init <DVTFilePath:0xc52ca8120:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09 PM.xcarchive/Products/Applications/BikeBell.app'>
+2026-01-01 07:09:16 +0000  Set distributionItems on context: (
+    "<IDEDistributionItem: 0xc58d67180; bundleID='au.com.pixelflex.BikeBell', path='<DVTFilePath:0xc52ca8120:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09\U202fPM.xcarchive/Products/Applications/BikeBell.app'>', codeSigningInfo='<_DVTCodeSigningInformation_Path: 0xc58d671e0; isSigned='1', isAdHocSigned='0', signingCertificate='<DVTSigningCertificate: 0xc58da9080; name='Apple Development: nicholasspackman@gmail.com (9PPNXZ45D2)', hash='F81CD55A09A8C1F674E1B2A2128313343042775D', serialNumber='4A62CA3C49A198379E4671BA5C286F14', certificateKinds='(\n    \"1.2.840.113635.100.6.1.12\",\n    \"1.2.840.113635.100.6.1.2\"\n), issueDate='2025-04-03 07:14:37 +0000''>', entitlements='{\n    \"application-identifier\" = \"U88A3D8S6W.au.com.pixelflex.BikeBell\";\n    \"com.apple.developer.team-identifier\" = U88A3D8S6W;\n    \"get-task-allow\" = 1;\n}', teamID='U88A3D8S6W', identifier='au.com.pixelflex.BikeBell', executablePath='<DVTFilePath:0xc52caac40:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09\U202fPM.xcarchive/Products/Applications/BikeBell.app/BikeBell'>', hardenedRuntime='0'>'>"
+)
+2026-01-01 07:09:16 +0000  Archs to thin for item /Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09 PM.xcarchive/Products/Applications/BikeBell.app are []
+2026-01-01 07:09:16 +0000  [OPTIONAL] Found platform <DVTPlatform:0xc5c0b8180:'com.apple.platform.iphoneos':<DVTFilePath:0xc5c0203f0:'/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform'>> and cert <DVTSigningCertificate: 0xc58da9080; name='Apple Development: nicholasspackman@gmail.com (9PPNXZ45D2)', hash='F81CD55A09A8C1F674E1B2A2128313343042775D', serialNumber='4A62CA3C49A198379E4671BA5C286F14', certificateKinds='(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+), issueDate='2025-04-03 07:14:37 +0000''> for <DVTFilePath:0xc52ca8120:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09 PM.xcarchive/Products/Applications/BikeBell.app'>
+2026-01-01 07:09:16 +0000  [OPTIONAL] Profile <DVTEmbeddedProvisioningProfile 0xc58da9080: name: iOS Team Provisioning Profile: au.com.pixelflex.BikeBell, UUID: 7394461a-50e2-4298-903c-e0af94953f12, teamName: Nicholas Spackman, teamIdentifierPrefixes: (
+    U88A3D8S6W
+), entitlements: {
+    "application-identifier" = "U88A3D8S6W.au.com.pixelflex.BikeBell";
+    "com.apple.developer.team-identifier" = U88A3D8S6W;
+    "get-task-allow" = 1;
+    "keychain-access-groups" =     (
+        "U88A3D8S6W.*",
+        "com.apple.token"
+    );
+}, appIdentifierName: XC au com pixelflex BikeBell, applicationIdentifierPrefixes: (
+    U88A3D8S6W
+), dateCreated: 2025-05-03 03:54:43 +0000, dateExpired: 2026-05-03 03:54:43 +0000, certificateKinds: {(
+    "1.2.840.113635.100.6.1.12",
+    "1.2.840.113635.100.6.1.2"
+)}, certificateSHA1Hashes: {(
+    F81CD55A09A8C1F674E1B2A2128313343042775D
+)}, supportedUDIDs: {(
+    "00008130-000418263460001c"
+)}, isUniversal: 0, isXcodeManaged: 1, platforms: {(
+    <DVTPlatform:0xc5c0b8280:'com.apple.platform.xros':<DVTFilePath:0xc5ac15500:'/Applications/Xcode.app/Contents/Developer/Platforms/XROS.platform'>>,
+    <DVTPlatform:0xc5c0b8200:'com.apple.platform.watchos':<DVTFilePath:0xc5c0204d0:'/Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform'>>,
+    <DVTPlatform:0xc5c0b8180:'com.apple.platform.iphoneos':<DVTFilePath:0xc5c0203f0:'/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform'>>
+)}, filePath: <DVTFilePath:0xc6b29ef40:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09 PM.xcarchive/Products/Applications/BikeBell.app/embedded.mobileprovision'>> for <DVTFilePath:0xc52ca8120:'/Users/nicholasspackman/Library/Developer/Xcode/Archives/2026-01-01/BikeBell 1-1-2026, 6.09 PM.xcarchive/Products/Applications/BikeBell.app'> was an automatic profile
+2026-01-01 07:09:16 +0000  Distributable's provisioning style is Automatic
+2026-01-01 07:09:17 +0000  App Store Connect request for store configuration response: <DVTITunesConnectConfigurationResponse: 0xc66bebd80; isSuccessful='1', configuration='{
+    U88A3D8S6W =     {
+        "com.apple.platform.appletvos" =         {
+            architectures =             {
+                defaultArch =                 {
+                    defaultProductType =                     {
+                        format =                         {
+                            bitCode =                             {
+                                supportLevel = unsupported;
+                            };
+                            compiledCode =                             {
+                                supportLevel = required;
+                            };
+                        };
+                    };
+                };
+            };
+            iconSource =             {
+                largeAppIcon = carInBinary;
+                primaryIcons = carInBinary;
+            };
+            onDemandResources =             {
+                sizeLimits =                 {
+                    assetPack = 512000000;
+                    prioritizedTotal = 2000000000;
+                    total = 20000000000;
+                };
+                supportLevel = supported;
+            };
+        };
+        "com.apple.platform.iphoneos" =         {
+            architectures =             {
+                defaultArch =                 {
+                    defaultProductType =                     {
+                        format =                         {
+                            bitCode =                             {
+                                supportLevel = unsupported;
+                            };
+                            compiledCode =                             {
+                                supportLevel = required;
+                            };
+                        };
+                    };
+                };
+            };
+            iconSource =             {
+                largeAppIcon = unsupported;
+                primaryIcons = pngInBinary;
+            };
+            onDemandResources =             {
+                sizeLimits =                 {
+                    assetPack = 512000000;
+                    total = 20000000000;
+                };
+                supportLevel = supported;
+            };
+        };
+        "com.apple.platform.macosx" =         {
+            architectures =             {
+                defaultArch =                 {
+                    defaultProductType =                     {
+                        format =                         {
+                            bitCode =                             {
+                                supportLevel = unsupported;
+                            };
+                            compiledCode =                             {
+                                supportLevel = required;
+                            };
+                        };
+                    };
+                };
+            };
+            iconSource =             {
+                largeAppIcon = pngInBinary;
+                primaryIcons = pngInBinary;
+            };
+            onDemandResources =             {
+                supportLevel = unsupported;
+            };
+        };
+        "com.apple.platform.watchos" =         {
+            architectures =             {
+                defaultArch =                 {
+                    defaultProductType =                     {
+                        format =                         {
+                            bitCode =                             {
+                                supportLevel = unsupported;
+                            };
+                            compiledCode =                             {
+                                supportLevel = required;
+                            };
+                        };
+                    };
+                };
+            };
+            iconSource =             {
+                largeAppIcon = unsupported;
+                primaryIcons = pngInBinary;
+            };
+            onDemandResources =             {
+                supportLevel = unsupported;
+            };
+        };
+        "com.apple.platform.xros" =         {
+            architectures =             {
+                defaultArch =                 {
+                    defaultProductType =                     {
+                        format =                         {
+                            bitCode =                             {
+                                supportLevel = unsupported;
+                            };
+                            compiledCode =                             {
+                                supportLevel = required;
+                            };
+                        };
+                    };
+                };
+            };
+            iconSource =             {
+                largeAppIcon = carInBinary;
+                primaryIcons = carInBinary;
+            };
+            onDemandResources =             {
+                supportLevel = unsupported;
+            };
+        };
+        configModelVersion = "1.1";
+    };
+    preflight =     (
+        U88A3D8S6W
+    );
+}', alertMessage='(null)', errors='(null)', warnings='(null)', infoMessages='(null)'>
+2026-01-01 07:09:17 +0000  App Store Connect team IDs for account (null) are (
+    U88A3D8S6W
+)
+2026-01-01 07:10:17 +0000  Step failed: <IDEDistributionUploadAccountStep: 0xc6cb4ffa0>: IDEDistribution.DistributionCredentialedProviderLocatorError.providerRequestFailed(DVTFoundation.PublisherWaitingError.timedOut(Optional("Fetching DVTActor for account \"\"")))
