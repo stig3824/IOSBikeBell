@@ -115,3 +115,15 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Xcode archives / exports
+*.xcarchive/
+*Export/
+exportOptions*.plist
+*.log
+
+# Xcode archives / exports
+*.xcarchive/
+*Export/
+exportOptions*.plist
+*.log
